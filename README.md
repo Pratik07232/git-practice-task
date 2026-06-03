@@ -1,1 +1,1 @@
-# git-first-practice-exam
+# git-practice-task
